@@ -1,0 +1,13 @@
+# Maven
+target/
+*.log
+*.class
+*.jar
+
+# Node.js (if hybrid)
+node_modules/
+
+# IDEs
+.vscode/
+.idea/
+*.iml
